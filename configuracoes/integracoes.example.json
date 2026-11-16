@@ -1,0 +1,22 @@
+{
+  "descricao": "Mapa de campos sem segredos; não é carregado automaticamente pelos adaptadores.",
+  "mercado_livre": {
+    "app_id": "PREENCHER_NA_INSTALACAO",
+    "redirect_uri": "https://SEU-TUNEL.trycloudflare.com/oauth/callback",
+    "expected_seller_id": "CONFIRMAR_POR_USERS_ME",
+    "segredo": "INSERIR_SOMENTE_NO_PROMPT_SEGURO",
+    "callback_local_port": 50687
+  },
+  "olist_v2": {
+    "token": "INSERIR_SOMENTE_NO_COFRE_DPAPI",
+    "credential_file": "CAMINHO_FORA_DO_REPOSITORIO",
+    "account_suffix": "CONFIRMAR_CONTA"
+  },
+  "olist_v3": {
+    "client_id": "PREENCHER_NA_INSTALACAO",
+    "client_secret": "INSERIR_SOMENTE_NO_PROMPT_SEGURO",
+    "redirect_uri": "http://127.0.0.1:8787/callback",
+    "expected_account": "CONFIRMAR_CONTA",
+    "listas": ["MELI CLASSICO", "MELI PREMIUM"]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "segsun-mercado",
+  "version": "1.0.1",
+  "description": "Pesquisar referências comparáveis via API e avaliar viabilidade de venda e margem de produtos e lotes SegSun.",
+  "author": {
+    "name": "SegSun"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "SegSun — Mercado",
+        "shortDescription": "Referências e viabilidade",
+        "longDescription": "Pesquisar referências comparáveis via API e avaliar viabilidade de venda e margem de produtos e lotes SegSun. Plugin privado com procedimentos SegSun versionados; integrações locais exigem autorização própria.",
+        "developerName": "SegSun",
+        "category": "Business & Operations",
+        "capabilities": [],
+        "defaultPrompt": "Use os padrões SegSun deste plugin para pesquisar referências comparáveis via API e avaliar viabilidade de venda e margem de produtos e lotes SegSun.",
+        "brandColor": "#101B42"
+      }
+    }
+  }
+}

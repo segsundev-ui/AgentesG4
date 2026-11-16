@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "segsun-gestor",
+  "version": "1.0.1",
+  "description": "Organizar sob demanda um lote SegSun de cadastro, descrição, imagens e revisão até a conferência na Olist.",
+  "author": {
+    "name": "SegSun"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "SegSun — Gestor",
+        "shortDescription": "Coordena lotes SegSun",
+        "longDescription": "Organizar sob demanda um lote SegSun de cadastro, descrição, imagens e revisão até a conferência na Olist. Plugin privado com procedimentos SegSun versionados; integrações locais exigem autorização própria.",
+        "developerName": "SegSun",
+        "category": "Business & Operations",
+        "capabilities": [],
+        "defaultPrompt": "Use os padrões SegSun deste plugin para organizar sob demanda um lote SegSun de cadastro, descrição, imagens e revisão até a conferência na Olist.",
+        "brandColor": "#101B42"
+      }
+    }
+  }
+}

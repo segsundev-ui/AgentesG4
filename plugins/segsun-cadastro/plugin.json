@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "segsun-cadastro",
+  "version": "1.0.1",
+  "description": "Preparar, revisar e executar cadastros ou atualizações Olist de produtos, kits e variações com preservação de vínculos.",
+  "author": {
+    "name": "SegSun"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "SegSun — Cadastro",
+        "shortDescription": "Cadastro Olist com revisão",
+        "longDescription": "Preparar, revisar e executar cadastros ou atualizações Olist de produtos, kits e variações com preservação de vínculos. Plugin privado com procedimentos SegSun versionados; integrações locais exigem autorização própria.",
+        "developerName": "SegSun",
+        "category": "Business & Operations",
+        "capabilities": [],
+        "defaultPrompt": "Use os padrões SegSun deste plugin para preparar, revisar e executar cadastros ou atualizações Olist de produtos, kits e variações com preservação de vínculos.",
+        "brandColor": "#101B42"
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "segsun-kits",
+  "version": "1.0.1",
+  "description": "Organizar kits e famílias SegSun preservando componentes, variações e otimizando galerias sem perder qualidade.",
+  "author": {
+    "name": "SegSun"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "SegSun — Kits",
+        "shortDescription": "Composição e reuso de kits",
+        "longDescription": "Organizar kits e famílias SegSun preservando componentes, variações e otimizando galerias sem perder qualidade. Plugin privado com procedimentos SegSun versionados; integrações locais exigem autorização própria.",
+        "developerName": "SegSun",
+        "category": "Business & Operations",
+        "capabilities": [],
+        "defaultPrompt": "Use os padrões SegSun deste plugin para organizar kits e famílias SegSun preservando componentes, variações e otimizando galerias sem perder qualidade.",
+        "brandColor": "#101B42"
+      }
+    }
+  }
+}

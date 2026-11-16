@@ -1,0 +1,65 @@
+[
+  {
+    "pacote": "segsun-auditoria-1.0.1.zip",
+    "validado": true,
+    "skills": 1,
+    "arquivos": 26,
+    "privacidade": "PUBLICAÇÃO NÃO SOLICITADA; criar somente PRIVATE"
+  },
+  {
+    "pacote": "segsun-cadastro-1.0.1.zip",
+    "validado": true,
+    "skills": 1,
+    "arquivos": 61,
+    "privacidade": "PUBLICAÇÃO NÃO SOLICITADA; criar somente PRIVATE"
+  },
+  {
+    "pacote": "segsun-conexoes-1.0.1.zip",
+    "validado": true,
+    "skills": 1,
+    "arquivos": 59,
+    "privacidade": "PUBLICAÇÃO NÃO SOLICITADA; criar somente PRIVATE"
+  },
+  {
+    "pacote": "segsun-descricoes-1.0.1.zip",
+    "validado": true,
+    "skills": 1,
+    "arquivos": 24,
+    "privacidade": "PUBLICAÇÃO NÃO SOLICITADA; criar somente PRIVATE"
+  },
+  {
+    "pacote": "segsun-fotos-1.0.1.zip",
+    "validado": true,
+    "skills": 1,
+    "arquivos": 25,
+    "privacidade": "PUBLICAÇÃO NÃO SOLICITADA; criar somente PRIVATE"
+  },
+  {
+    "pacote": "segsun-gestor-1.0.1.zip",
+    "validado": true,
+    "skills": 1,
+    "arquivos": 31,
+    "privacidade": "PUBLICAÇÃO NÃO SOLICITADA; criar somente PRIVATE"
+  },
+  {
+    "pacote": "segsun-kits-1.0.1.zip",
+    "validado": true,
+    "skills": 1,
+    "arquivos": 26,
+    "privacidade": "PUBLICAÇÃO NÃO SOLICITADA; criar somente PRIVATE"
+  },
+  {
+    "pacote": "segsun-mercado-1.0.1.zip",
+    "validado": true,
+    "skills": 1,
+    "arquivos": 60,
+    "privacidade": "PUBLICAÇÃO NÃO SOLICITADA; criar somente PRIVATE"
+  },
+  {
+    "pacote": "segsun-precos-1.0.1.zip",
+    "validado": true,
+    "skills": 1,
+    "arquivos": 60,
+    "privacidade": "PUBLICAÇÃO NÃO SOLICITADA; criar somente PRIVATE"
+  }
+]

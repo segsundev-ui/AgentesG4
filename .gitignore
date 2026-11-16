@@ -1,0 +1,74 @@
+# Dependências, compilações e caches
+**/node_modules/
+**/__pycache__/
+*.py[cod]
+*.tsbuildinfo
+**/dist/
+**/.next/
+**/.vinext/
+**/.wrangler/
+**/.sites-runtime/
+**/next-env.d.ts
+.validation-deps/
+backups/
+
+# Credenciais e configuração privada de execução
+**/.env
+**/.env.*
+!**/.env.example
+**/.dev.vars*
+*.pem
+*.key
+*.dpapi
+*.pfx
+*.p12
+**/auth.json
+**/credentials.json
+**/*credential*.json
+
+# Estado de processo e pacotes gerados
+*.log
+*.lock
+!**/package-lock.json
+**/outputs/
+**/work/
+cloud/*-update.zip
+projects/estudo-de-mercado/panel/data/service.json
+projects/estudo-de-mercado/panel/data/research-runs/
+artifacts/teste-executor-local/
+CONTINUAR-NUVEM.bundle
+Transferencia-Precificacao-*.zip
+
+# Artefatos intermediários de migração, sem função operacional
+artifacts/implantacao/
+artifacts/equipe-piloto/estado-antes-equipe.json
+artifacts/erro-ui.png
+
+.DS_Store
+Thumbs.db
+
+# Captura privada do cadastro de autenticação
+artifacts/olist-v3-aplicativo-codex.png
+# Private Olist snapshots, execution journals and manager reference images.
+projects/estudo-de-mercado/panel/data/olist-plans/
+projects/estudo-de-mercado/panel/data/olist-references/
+projects/estudo-de-mercado/panel/data/olist-list-prices/
+projects/estudo-de-mercado/panel/data/state.json
+
+# Configurações privadas das instalações de agentes
+.agents/skills/segsun-catalogo-olist/config.json
+**/panel/config.json
+**/panel/data/
+
+**/gtin-journals/
+
+/Acervo Local Privado/
+
+# Configurações e relações locais da instalação
+/configuracoes/integracoes.local.json
+**/registro-interno*.json
+**/inventario*.csv
+**/preparados*.csv
+
+# Intermediários de inspeção de planilhas
+*.xlsx.inspect.ndjson

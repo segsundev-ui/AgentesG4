@@ -1,0 +1,9 @@
+{
+  "schema": "market-panel-config/v1",
+  "ui_project_relative": "panel/bundle.html",
+  "bind": "127.0.0.1",
+  "port": 50686,
+  "write_enabled": false,
+  "research_mode": "api_local",
+  "schedule": null
+}

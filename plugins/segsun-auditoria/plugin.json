@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "segsun-auditoria",
+  "version": "1.0.1",
+  "description": "Conferir cadastros, GTINs, famílias e anúncios SegSun e diagnosticar bloqueio, falta de estoque e duplicidade.",
+  "author": {
+    "name": "SegSun"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "SegSun — Auditoria",
+        "shortDescription": "Conferência de ERP e anúncios",
+        "longDescription": "Conferir cadastros, GTINs, famílias e anúncios SegSun e diagnosticar bloqueio, falta de estoque e duplicidade. Plugin privado com procedimentos SegSun versionados; integrações locais exigem autorização própria.",
+        "developerName": "SegSun",
+        "category": "Business & Operations",
+        "capabilities": [],
+        "defaultPrompt": "Use os padrões SegSun deste plugin para conferir cadastros, GTINs, famílias e anúncios SegSun e diagnosticar bloqueio, falta de estoque e duplicidade.",
+        "brandColor": "#101B42"
+      }
+    }
+  }
+}

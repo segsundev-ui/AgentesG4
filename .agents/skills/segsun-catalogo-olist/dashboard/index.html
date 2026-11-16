@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>SegSun · Central de catálogo</title><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/operation.css"><script src="/app.js" defer></script></head>
+<body>
+<aside class="sidebar">
+  <a class="brand" href="/" aria-label="SegSun início"><span class="brand-mark">S</span><span>SegSun<small>CENTRAL DE CATÁLOGO</small></span></a>
+  <p class="nav-label">OPERAÇÃO</p>
+  <nav aria-label="Navegação principal"><button class="nav-item selected" data-view="overview"><span>◫</span>Visão geral</button><button class="nav-item" data-view="queue"><span>☷</span>Fila de produção <b id="navQueueCount">0</b></button><button class="nav-item" data-view="activity"><span>◷</span>Linha do tempo</button><button class="nav-item" data-view="criteria"><span>✓</span>Critérios de qualidade</button></nav>
+  <div class="sidebar-note"><span class="note-icon">↗</span><strong>Um cadastro por vez.</strong><p>Produção, auditoria e confirmação antes de passar ao próximo.</p></div>
+  <div class="sidebar-bottom"><span class="local-dot"></span><span>Painel local<small>Consulta Olist sob demanda</small></span></div>
+</aside>
+<div class="main-shell">
+<header class="topbar"><div class="breadcrumb">SEGSUN <span>/</span> OPERAÇÃO OLIST</div><div class="topbar-right"><span id="connectionStatus" class="connection"><i></i>Conectando</span><button id="refreshButton" class="icon-button" aria-label="Atualizar painel" title="Atualizar painel">↻</button><div class="avatar" aria-hidden="true">SS</div></div></header>
+<main>
+  <section class="page-heading"><div><p class="eyebrow">CATÁLOGO SEGSUN</p><h1 id="pageTitle">Produção de catálogo</h1><p id="pageSubtitle">Acompanhe o andamento e escolha o próximo lote.</p></div><button class="button secondary" id="newTaskButton"><span>＋</span>Nova tarefa</button></section>
+  <div class="notice error" id="loadError" hidden role="status"></div>
+  <section class="panel run-summary" id="runSummary" aria-labelledby="runHeading">
+    <div class="section-heading"><div><p class="eyebrow">STATUS DA PRODUÇÃO</p><h2 id="runHeading">Carregando o andamento</h2></div><span class="badge" id="runBadge">Aguarde</span></div>
+    <p id="runDetails" role="status"></p><p id="runNext" class="run-next"></p><small id="runTime"></small>
+  </section>
+  <section class="panel preview-panel" id="olistPreviewPanel" aria-labelledby="olistPreviewTitle">
+    <div class="section-heading"><div><h2 id="olistPreviewTitle">Produção sob demanda</h2><p>Consulte os produtos da tag “Descrição e foto” e escolha quais SKUs deseja produzir.</p></div><button type="button" id="previewOlist" class="button secondary">Consultar Olist</button></div>
+    <p>Mesmo com oito imagens, a galeria pode estar fora do padrão SegSun. A consulta mostra a quantidade cadastrada. A qualidade, a versão real e o layout são conferidos na produção.</p>
+    <p id="previewFeedback" role="status"></p>
+    <details id="olistConnections"><summary>Conexões Olist V2 e V3</summary>
+      <button type="button" id="testOlistV2" class="button secondary">Testar V2</button>
+      <label for="olistV2Token">Novo token V2</label><input id="olistV2Token" type="password" autocomplete="off" maxlength="512">
+      <button type="button" id="connectOlistV2" class="button secondary">Reconectar V2</button>
+      <button type="button" id="testOlistV3" class="button secondary">Testar V3</button>
+      <button type="button" id="connectOlistV3" class="button secondary">Autorizar / reconectar V3</button>
+      <p id="olistConnectionFeedback" role="status"></p>
+    </details>
+    <div id="previewSkuList" class="preview-sku-list"></div>
+    <div class="preview-footer"><span id="selectionHint">Consulte a Olist para ver os SKUs disponíveis.</span><button type="button" id="startSelected" class="button primary" disabled>Autorizar e iniciar selecionados</button></div>
+  </section>
+  <section id="overviewView" class="view">
+    <div class="schedule-strip" hidden><span class="schedule-icon">◷</span><div><strong id="scheduleTitle">Execução sob demanda</strong><p id="scheduleDescription">Consulte e selecione os SKUs</p></div></div>
+    <section class="operation-health panel" aria-labelledby="healthTitle"><div class="section-heading"><div><h2 id="healthTitle">Consulta Olist e execução</h2><p>Acompanhe o teste da conexão, a última consulta e o processo local.</p></div><span id="readStatus" class="badge">Conferindo registros</span></div><div class="health-grid"><article><small>Última leitura concluída na Olist</small><strong id="lastOlistRead">Sem registro</strong><p id="lastOlistResult"></p></article><article><small>Modo da próxima consulta</small><strong id="nextOlistRead">Sem previsão</strong><p id="olistScheduleNote"></p></article><article><small>Processo do painel</small><strong id="dashboardProcess">Aguardando resposta</strong><p id="automationState">Aguardando atividade registrada.</p></article></div><p id="olistReadWarning" class="health-warning" hidden role="status"></p></section>
+    <div class="metrics-grid">
+      <article class="metric"><div class="metric-label">Em espera <span>◷</span></div><strong id="metricWaiting">0</strong><p>Aguardam próxima execução</p></article>
+      <article class="metric"><div class="metric-label">Na fila <span>↗</span></div><strong id="metricEligible">0</strong><p>Disponíveis para revisão</p></article>
+      <article class="metric"><div class="metric-label">Em produção <span>◉</span></div><strong id="metricProcessing">0</strong><p>SKU ou família em andamento</p></article>
+      <article class="metric accent"><div class="metric-label">Concluídos nesta fila <span>✓</span></div><strong id="metricDone">0</strong><p>SKUs com gravação conferida</p></article>
+    </div>
+    <details class="panel stage-history"><summary>Ver histórico das etapas</summary><div class="agents-grid" id="agentCards"></div></details>
+    <div class="overview-bottom"><section class="panel"><div class="panel-heading"><h2>Próximos trabalhos</h2><button class="text-button" data-view="queue">Ver fila completa ↗</button></div><div id="nextJobs"></div></section><section class="panel"><div class="panel-heading"><h2>Últimas atividades</h2><button class="text-button" data-view="activity">Ver tudo ↗</button></div><div id="recentActivity"></div></section></div>
+    <section class="history-banner"><div class="history-icon">▤</div><div><p class="eyebrow">HISTÓRICO DO CATÁLOGO</p><h3><span id="historySkuCount">0</span> cadastros · <span id="historyImageCount">0</span> imagens conferidas</h3><p>Entregas anteriores, separadas da produção desta fila.</p><p class="price-note" id="historyPriceNote"></p></div><button class="button secondary" id="showHistoryButton">Consultar histórico</button></section>
+  </section>
+  <section id="queueView" class="view" hidden>
+    <div class="tab-bar" role="tablist"><button class="tab active" data-table="queue" role="tab" aria-selected="true">Fila atual</button><button class="tab" data-table="requests" role="tab" aria-selected="false">Solicitações manuais</button><button class="tab" data-table="history" role="tab" aria-selected="false">Histórico anterior</button></div>
+    <div class="filter-toolbar"><label class="search-field"><span>⌕</span><input id="searchInput" type="search" placeholder="Buscar SKU ou produto…" aria-label="Buscar SKU ou produto"></label><select id="statusFilter" aria-label="Filtrar status"><option value="">Todos os status</option><option value="waiting">Em espera</option><option value="eligible">Elegível</option><option value="processing">Em produção</option><option value="done">Concluído</option><option value="blocked">Bloqueado</option><option value="needs_reference">Precisa de referência</option><option value="waiting_images">Aguardando imagens</option><option value="needs_reconciliation">Conciliação necessária</option><option value="cancelled">Cancelado</option><option value="historical_done">Histórico conferido</option><option value="pending">Solicitação aguardando</option><option value="resolving">Conferindo SKU solicitado</option><option value="queued">Solicitação incluída</option><option value="needs_information">Solicitação precisa de informação</option></select><label class="date-filter"><input id="dateFilter" type="date" aria-label="Filtrar data do registro"></label><button class="button quiet" id="clearFilters">Limpar</button></div>
+    <div class="table-context"><p id="tableContext">A fila é lida do controle local. Nenhuma atividade é simulada.</p><span id="resultCount">0 itens</span></div>
+    <section class="panel table-panel"><div class="table-scroll"><table><thead id="workTableHead"></thead><tbody id="workTableBody"></tbody></table></div><div class="empty-state" id="queueEmpty" hidden><span>✓</span><h3>Nenhum item nesta visualização</h3><p>Ajuste os filtros ou crie uma solicitação. Fila vazia não significa agente trabalhando.</p></div></section>
+  </section>
+  <section id="activityView" class="view" hidden><div class="filter-toolbar"><select id="roleFilter" aria-label="Filtrar agente"><option value="">Todos os agentes e fila</option><option value="demanda-controle">Demanda e controle</option><option value="produtor">Produtor</option><option value="revisor-auditor">Revisor e auditor</option><option value="gestor">Gestor</option><option value="fila">Eventos da fila</option></select><p class="toolbar-help">Eventos reais, com data e horário de Brasília.</p></div><section class="panel timeline-panel"><div id="timeline"></div></section></section>
+  <section id="criteriaView" class="view" hidden>
+    <div class="criteria-intro"><span class="subtle-tag">Como um cadastro é aprovado</span><h2>Produto real. Dados coerentes. Evidência salva.</h2><p>Estes são os critérios do fluxo, e não aprovações automáticas de todos os itens.</p></div>
+    <div class="criteria-grid">
+      <article class="criterion"><span>01</span><h3>Produto e versão reais</h3><p>Conferir modelo, corpo, rótulo, conexão, cor e acessórios com fotos reais do estoque. Uma versão antiga correta não é substituída só porque existe uma versão mais nova.</p></article>
+      <article class="criterion"><span>02</span><h3>Oito imagens por IA</h3><p>Cada imagem nova nasce de referência real e passa por inspeção. Manter galerias de IA já corretas. Quantidade do kit precisa bater com capa e conteúdo. Exceções documentadas têm nove fotos.</p></article>
+      <article class="criterion"><span>03</span><h3>Título e descrição</h3><p>Título claro em até 60 caracteres. Descrição com benefícios, especificações, aplicações, conteúdo da embalagem e informações importantes. Cada variação descreve sua própria opção.</p></article>
+      <article class="criterion"><span>04</span><h3>Peso e embalagem</h3><p>Separar medida do produto e medida de envio. Conferir unidade e quantidade do kit. Estimativas ficam identificadas nas observações; não são apresentadas como medição física.</p></article>
+      <article class="criterion"><span>05</span><h3>SKUs, kits e variações</h3><p>Manter IDs, SKUs, grades e vínculos. Conferir os componentes e multiplicadores. Se a gravação do pai propagar dados, restaurar os dados e as fotos próprios dos filhos.</p></article>
+      <article class="criterion"><span>06</span><h3>EAN, preço e liberação</h3><p>Não inventar EAN, preço ou característica técnica. Preservar os dados corretos do time. R$ 0,01 é preço provisório autorizado, não validação comercial. A tag final exige auditoria e releitura na Olist.</p></article>
+    </div>
+    <div class="notice neutral"><strong>Fluxo na Olist: “Descrição e foto” → “Revisão”.</strong> O agente encaminha o cadastro conferido para revisão do time. A liberação para subir à plataforma vem depois; não há publicação direta no Mercado Livre nem criação de anúncios duplicados.</div>
+  </section>
+  <footer class="page-footer"><span id="updatedAt">Aguardando leitura do estado local</span><span>SegSun · controle de catálogo</span></footer>
+</main>
+</div>
+<dialog id="taskDialog"><form id="taskForm"><div class="dialog-heading"><div><p class="eyebrow">SOLICITAÇÃO MANUAL</p><h2>O que precisa de ajuste?</h2></div><button type="button" class="icon-button" id="closeTaskDialog" aria-label="Fechar solicitação">×</button></div><p class="dialog-description">A tarefa entra no controle local e será lida na próxima execução iniciada no Codex. Não dispara o Codex imediatamente. A urgência prioriza o próximo trabalho, sem interromper o SKU ou família em andamento.</p><label class="form-label">SKU<input name="sku" required maxlength="80" placeholder="Ex.: KIT10CONGEN50" autocomplete="off"></label><label class="form-label">Ajuste necessário<textarea name="instructions" required minlength="5" maxlength="4000" rows="4" placeholder="Descreva o que revisar, corrigir ou produzir…"></textarea></label><label class="form-label">Prioridade<select name="priority"><option value="normal">Normal · segue a fila</option><option value="urgent">Urgente · próximo trabalho disponível</option></select></label><p class="form-feedback" id="taskFeedback" role="status"></p><div class="dialog-actions"><button type="button" class="button secondary" id="cancelTaskDialog">Cancelar</button><button type="submit" class="button primary" id="submitTaskButton">Salvar solicitação</button></div></form></dialog>
+<dialog id="detailDialog" class="detail-dialog"><div class="dialog-heading"><div><p class="eyebrow" id="detailEyebrow">DETALHES DO REGISTRO</p><h2 id="detailTitle">SKU</h2></div><button class="icon-button" id="closeDetailDialog" aria-label="Fechar detalhes">×</button></div><div id="detailContent"></div></dialog>
+<div id="toast" class="toast" role="status" hidden></div>
+</body></html>

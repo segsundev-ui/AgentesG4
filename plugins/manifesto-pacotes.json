@@ -1,0 +1,74 @@
+[
+  {
+    "nome": "SegSun — Descrições",
+    "slug": "segsun-descricoes",
+    "version": "1.0.1",
+    "arquivo": "plugins/pacotes/segsun-descricoes-1.0.1.zip",
+    "sha256": "b3a1be034870e78b03af9f623c26b3154823142664cb532ac9d8621d26eda60e",
+    "privado": true
+  },
+  {
+    "nome": "SegSun — Fotos",
+    "slug": "segsun-fotos",
+    "version": "1.0.1",
+    "arquivo": "plugins/pacotes/segsun-fotos-1.0.1.zip",
+    "sha256": "79308c720c1b5d2fabd5974033847e19f5c4ac22273c52e85e10625f94e2fb0b",
+    "privado": true
+  },
+  {
+    "nome": "SegSun — Kits",
+    "slug": "segsun-kits",
+    "version": "1.0.1",
+    "arquivo": "plugins/pacotes/segsun-kits-1.0.1.zip",
+    "sha256": "74545a452c51a84565526788b173202cb9d8cd2fab69657f393427382689869f",
+    "privado": true
+  },
+  {
+    "nome": "SegSun — Cadastro",
+    "slug": "segsun-cadastro",
+    "version": "1.0.1",
+    "arquivo": "plugins/pacotes/segsun-cadastro-1.0.1.zip",
+    "sha256": "733bce5278ffdd26e9d06de4d431b14252ba4d49736793ed749868898030ea82",
+    "privado": true
+  },
+  {
+    "nome": "SegSun — Preços",
+    "slug": "segsun-precos",
+    "version": "1.0.1",
+    "arquivo": "plugins/pacotes/segsun-precos-1.0.1.zip",
+    "sha256": "8eee6cc058d599b5958adca1daa34fb31157aa01c12e914e9e277e80f75ad91d",
+    "privado": true
+  },
+  {
+    "nome": "SegSun — Mercado",
+    "slug": "segsun-mercado",
+    "version": "1.0.1",
+    "arquivo": "plugins/pacotes/segsun-mercado-1.0.1.zip",
+    "sha256": "683b4d7c7bac9b1977aca6f0c1e4bec08872b74e479330142ef751638813a150",
+    "privado": true
+  },
+  {
+    "nome": "SegSun — Auditoria",
+    "slug": "segsun-auditoria",
+    "version": "1.0.1",
+    "arquivo": "plugins/pacotes/segsun-auditoria-1.0.1.zip",
+    "sha256": "6a502d6339f9bc53a13fc9968aee9d9c09334c3d37519b75a53b02889e6804cb",
+    "privado": true
+  },
+  {
+    "nome": "SegSun — Conexões",
+    "slug": "segsun-conexoes",
+    "version": "1.0.1",
+    "arquivo": "plugins/pacotes/segsun-conexoes-1.0.1.zip",
+    "sha256": "42023a2207997d673940b292e33625488455552eccdf587a96b253e83c3a9872",
+    "privado": true
+  },
+  {
+    "nome": "SegSun — Gestor",
+    "slug": "segsun-gestor",
+    "version": "1.0.1",
+    "arquivo": "plugins/pacotes/segsun-gestor-1.0.1.zip",
+    "sha256": "ff134f6367ec1ae81d19240c565eb1a3a9abb6139d186568685fb0fe606f16a9",
+    "privado": true
+  }
+]

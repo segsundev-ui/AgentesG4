@@ -1,0 +1,9 @@
+/config.json
+*.dpapi
+*.db*
+*.log
+__pycache__/
+.venv/
+/state/
+/outputs/
+/references-local/

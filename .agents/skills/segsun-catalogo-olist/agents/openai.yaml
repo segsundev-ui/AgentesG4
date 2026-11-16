@@ -1,0 +1,4 @@
+interface:
+  display_name: "Catálogo SegSun Olist"
+  short_description: "Revisa fotos e cadastros da SegSun na Olist"
+  default_prompt: "Use $segsun-catalogo-olist para revisar a fila de produtos da Olist e concluir os cadastros maduros."

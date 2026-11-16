@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "segsun-precos",
+  "version": "1.0.1",
+  "description": "Calcular ganho, separar preço final do cheio e preparar ou gravar valores nas listas MELI CLASSICO/PREMIUM após aprovação.",
+  "author": {
+    "name": "SegSun"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "SegSun — Preços",
+        "shortDescription": "Listas MELI e ganho",
+        "longDescription": "Calcular ganho, separar preço final do cheio e preparar ou gravar valores nas listas MELI CLASSICO/PREMIUM após aprovação. Plugin privado com procedimentos SegSun versionados; integrações locais exigem autorização própria.",
+        "developerName": "SegSun",
+        "category": "Business & Operations",
+        "capabilities": [],
+        "defaultPrompt": "Use os padrões SegSun deste plugin para calcular ganho, separar preço final do cheio e preparar ou gravar valores nas listas MELI CLASSICO/PREMIUM após aprovação.",
+        "brandColor": "#101B42"
+      }
+    }
+  }
+}

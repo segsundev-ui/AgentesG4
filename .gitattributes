@@ -1,0 +1,3 @@
+# Preservar bytes entre Windows/Linux: fontes, ZIPs e motores têm hashes auditados.
+* -text
+projects/estudo-de-mercado/engine/motor_original.py text eol=lf

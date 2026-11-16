@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "segsun-fotos",
+  "version": "1.0.1",
+  "description": "Produzir oito fotos SegSun por IA com referência do produto real e qualidade visual do carregador com quadro Mobi Box.",
+  "author": {
+    "name": "SegSun"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "SegSun — Fotos",
+        "shortDescription": "Artes no padrão Mobi Box",
+        "longDescription": "Produzir oito fotos SegSun por IA com referência do produto real e qualidade visual do carregador com quadro Mobi Box. Plugin privado com procedimentos SegSun versionados; integrações locais exigem autorização própria.",
+        "developerName": "SegSun",
+        "category": "Business & Operations",
+        "capabilities": [],
+        "defaultPrompt": "Use os padrões SegSun deste plugin para produzir oito fotos SegSun por IA com referência do produto real e qualidade visual do carregador com quadro Mobi Box.",
+        "brandColor": "#101B42"
+      }
+    }
+  }
+}

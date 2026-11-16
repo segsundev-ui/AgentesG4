@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "segsun-conexoes",
+  "version": "1.0.1",
+  "description": "Verificar e orientar autenticação Olist V2/V3 e Mercado Livre SegSun, distinguindo credenciais locais e contas.",
+  "author": {
+    "name": "SegSun"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "SegSun — Conexões",
+        "shortDescription": "APIs Olist e ML SegSun",
+        "longDescription": "Verificar e orientar autenticação Olist V2/V3 e Mercado Livre SegSun, distinguindo credenciais locais e contas. Plugin privado com procedimentos SegSun versionados; integrações locais exigem autorização própria.",
+        "developerName": "SegSun",
+        "category": "Business & Operations",
+        "capabilities": [],
+        "defaultPrompt": "Use os padrões SegSun deste plugin para verificar e orientar autenticação Olist V2/V3 e Mercado Livre SegSun, distinguindo credenciais locais e contas.",
+        "brandColor": "#101B42"
+      }
+    }
+  }
+}

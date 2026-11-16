@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "segsun-descricoes",
+  "version": "1.0.1",
+  "description": "Criar ou melhorar descrições completas e títulos claros de produtos e kits SegSun, usando dados técnicos confirmados.",
+  "author": {
+    "name": "SegSun"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "SegSun — Descrições",
+        "shortDescription": "Texto e títulos SegSun",
+        "longDescription": "Criar ou melhorar descrições completas e títulos claros de produtos e kits SegSun, usando dados técnicos confirmados. Plugin privado com procedimentos SegSun versionados; integrações locais exigem autorização própria.",
+        "developerName": "SegSun",
+        "category": "Business & Operations",
+        "capabilities": [],
+        "defaultPrompt": "Use os padrões SegSun deste plugin para criar ou melhorar descrições completas e títulos claros de produtos e kits SegSun, usando dados técnicos confirmados.",
+        "brandColor": "#101B42"
+      }
+    }
+  }
+}

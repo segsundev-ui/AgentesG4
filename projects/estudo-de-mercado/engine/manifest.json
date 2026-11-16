@@ -1,0 +1,9 @@
+{
+  "version": "original-v1",
+  "file": "motor_original.py",
+  "sha256": "b009f4415a12e50491b415e39a4a6cd8e830dbc4b26a874d0e6fb3c7212ebe2f",
+  "origin": "motor_precificacao.py fornecido pelo usuário nesta sessão",
+  "unchanged": true,
+  "economic_assumptions_validated": false,
+  "notes": "Snapshot imutável da planilha; adaptador calculate.py é separado; nenhuma alteração do divisor 0.4."
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "manual_catalog_only": true,
+  "account_suffix": "0160",
+  "expected_account_suffix": "0160",
+  "timezone": "America/Sao_Paulo",
+  "workspace": "C:/SegSun/Trabalho",
+  "reference_root": "C:/SegSun/Referencias",
+  "state_root": "C:/SegSun/EstadoCatalogo",
+  "credential_file": "C:/SegSun/credencial-olist.dpapi",
+  "python": "C:/SegSun/.venv/Scripts/python.exe",
+  "pending_tag_id": "361177566",
+  "pending_tag_name": "Descrição e foto",
+  "ready_tag_id": "361438167",
+  "ready_tag_name": "Revisão",
+  "status_group_id": "361177331",
+  "discovery_hours": [],
+  "production_hours": [],
+  "minimum_pending_seconds": 3600,
+  "run_work_window_minutes": 55,
+  "default_image_count": 8,
+  "images_per_sku": 8,
+  "status_group_tag_ids": [
+    "361898208",
+    "361177601",
+    "361177566",
+    "361438167",
+    "361177656"
+  ],
+  "allow_placeholder_price": true,
+  "placeholder_price": 0.01,
+  "allow_amp_unit_normalization": true,
+  "image_count_overrides": {
+    "WALLBOX+MOBIBOX": 9
+  },
+  "all_new_images_require_builtin_image_gen": true,
+  "real_product_reference_required": true,
+  "preserve_correct_existing_data": true,
+  "preserve_current_gtin": true,
+  "preserve_positive_prices": true,
+  "temporary_zero_price": {
+    "value": 0.01,
+    "authorized_for_segsun_workflow": true,
+    "record_price_pending_in_report": true,
+    "never_publish_marketplace_directly": true
+  },
+  "estimated_shipping_allowed": true,
+  "estimated_shipping_requires_internal_note": true,
+  "write_owner_role": "gestor",
+  "roles": [
+    "demanda-controle",
+    "produtor",
+    "revisor-auditor",
+    "gestor"
+  ],
+  "max_concurrent_roles": 4,
+  "external_marketplace_publish_allowed": false,
+  "browser_olist_allowed": false
+}
