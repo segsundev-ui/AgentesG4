@@ -1,6 +1,21 @@
-# SegSun — plugins, agentes e precificação
+# SegSun | Material de apoio para a G4
 
-Entrega revisada e conferida novamente em 16/11/2026 para compartilhar o método de trabalho e o código. Comece pelo [guia de uso](docs/INICIO-RAPIDO.md) e pela [explicação dos cálculos](docs/CALCULOS.md).
+**O foco atual é Elétrica e Solar.** A SegSun adiantou alguns testes para explorar o G4S. A equipe da G4 conduz a construção e a validação das entregas previstas no cronograma e pode aproveitar o que fizer sentido.
+
+### [Comece pelo resumo dos testes no G4S](g4s/README.md)
+
+O resumo reúne resultados, limitações e dois exemplos para análise. Para avaliar essa parte, basta ler a pasta [g4s](g4s/). Ela não depende do código do site. Nenhuma rotina é ativada ao abrir os arquivos.
+
+## Acervo anterior | Novembro de 2026
+
+A equipe pode consultar o material de marketplace se precisar de um exemplo de integração. Os nove plugins incluem cópias dos recursos usados por cada um. Para estudar uma skill, abra o código correspondente em [plugins](plugins/README.md). Os ZIPs são versões empacotadas para instalação.
+
+As planilhas incluem exemplos históricos de produtos e custos. Consulte a [proveniência](references/PROVENIENCIA.md) antes de redistribuí-las.
+
+<details>
+<summary>Ver ferramentas locais, planilhas e documentação de precificação</summary>
+
+Entrega de 16/11/2026. Consulte o [guia de uso](docs/INICIO-RAPIDO.md).
 
 | Conteúdo | Onde encontrar |
 |---|---|
@@ -23,3 +38,5 @@ Os plugins carregam procedimentos e auxiliares locais. Cada pessoa precisa de am
 O painel funciona neste computador com Python 3.10 ou superior. Pesquisa e operações Olist precisam das integrações indicadas nos guias. A versão antiga de nuvem foi excluída desta entrega por divergir do cálculo local. Este pacote não promete execução automática com o computador desligado.
 
 Esta pasta contém uma cópia selecionada dos fontes, sem histórico Git anterior, estados do painel, tokens, cofres, caches ou dependências instaladas. A planilha histórica foi incluída com autorização, como referência de cálculo. A original está em `references/`, incluída com seus exemplos por autorização do gestor. A calculadora revisada para novos estudos está em `planilhas/`. Os valores de exemplo são simulações.
+
+</details>
